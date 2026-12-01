@@ -1,0 +1,2 @@
+# Intentionally empty. Cloudflare Pages serves directory index files and trailing-slash URLs natively.
+# Add rules here only for real legacy or cross-domain redirects.
